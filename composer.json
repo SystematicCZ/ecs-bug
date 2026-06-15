@@ -1,0 +1,19 @@
+{
+  "name": "your-vendor/ecs-final-class-bug",
+  "description": "Reproducer: ECS FinalClassFixer makes a Doctrine entity final",
+  "type": "project",
+  "require": {
+    "php": ">=8.1",
+    "doctrine/orm": "^3.6"
+  },
+  "require-dev": {
+    "symplify/easy-coding-standard": "^13.1"
+  },
+  "autoload": {
+    "psr-4": {
+      "App\\": "src/"
+    }
+  },
+  "minimum-stability": "stable",
+  "prefer-stable": true
+}
